@@ -1,4 +1,7 @@
-# AI for Structured Requirements & Manual Test Generation
+# Early SDD with GitHub Copilot Agents
+
+> **Dummy example from my first steps with Spec-Driven Development (SDD).**
+> Built in **February 2026** (playbook dated 2026-02-15) as an early experiment with custom agents. It is a small, simplified demo, not a production-ready framework, and the sample requirement in `examples/` is made up. I'm publishing it as-is to show where my work with SDD and AI agents started.
 
 Two chained **GitHub Copilot custom agents** that turn vague, high-level requirements into structured, traceable specifications and then into manual test cases, all stored as Markdown in your repository.
 
