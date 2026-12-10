@@ -1,6 +1,6 @@
 # Early SDD with GitHub Copilot Agents
 
-> **Dummy example from my first steps with Spec-Driven Development (SDD).**
+> **Dummy example with Spec-Driven Development (SDD).**
 > It is a small, simplified demo, not a production-ready framework, and the sample requirement in `examples/` is made up. 
 
 Two chained **GitHub Copilot custom agents** that turn vague, high-level requirements into structured, traceable specifications and then into manual test cases, all stored as Markdown in your repository.
